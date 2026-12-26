@@ -1,9 +1,11 @@
 """One Percent, One Last Line — make.fun entry.
 
-Writes the dying phone's final line to entry.txt.
+Writes the dying phone's final line to entry.txt: one sentence,
+under 100 bytes, from a phone at one percent battery.
 """
 import os
 
+# The last line: it survived everything except one more video.
 LINE = (
     "I survived drops, toilets, and your toddler. "
     "I will not survive your 'just one more video'."
